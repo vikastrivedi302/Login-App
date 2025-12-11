@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Aman",
+      "email": "aman@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "23b2",
+      "name": "akash",
+      "email": "akash@gmail.com",
+      "password": "akash@123"
+    },
+    {
+      "id": "c316",
+      "name": "archit",
+      "email": "aghghg@gmail.com",
+      "password": "aman123"
+    }
+  ],
+  "todos": [
+    {
+      "id": "3829",
+      "task": "Hii I am Hungry",
+      "userId": "1"
+    }
+  ]
+}
